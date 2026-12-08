@@ -19,11 +19,11 @@
 - Waterproofing service
 
 ## Guides
-- [Rodent Control Chesapeake for Rats and Mice](https://local-business-guides.github.io/priority-pest-services-chesapeake/rodent-control-chesapeake/): Rodent Control Chesapeake homeowners can discuss rat and mouse removal, management and a home inspection. Call Priority Pest Services to plan next steps.
+- [Bed Bug Treatment Chesapeake for Homeowners](https://local-business-guides.github.io/priority-pest-services-chesapeake/bed-bug-treatment-chesapeake/): Bed Bug Treatment Chesapeake helps you take a clear next step when you suspect an infestation. Ask Priority Pest Services for a free home inspection.
 - [Pest Control Services Chesapeake Homeowners Can Call](https://local-business-guides.github.io/priority-pest-services-chesapeake/pest-control-services-chesapeake/): Pest Control Services Chesapeake: get help identifying pest activity and planning next steps for your Chesapeake home. Call Priority Pest Services today.
 - [Exterminator Chesapeake Homeowners Can Contact](https://local-business-guides.github.io/priority-pest-services-chesapeake/exterminator-chesapeake/): Exterminator Chesapeake homeowners can call for help with pest concerns and a free home inspection. Discuss your next step with Priority Pest Services.
 - [Termite Control Chesapeake for Homeowners](https://local-business-guides.github.io/priority-pest-services-chesapeake/termite-control-chesapeake/): Termite Control Chesapeake homeowners can discuss inspection, pest service and possible wood repairs with a local team. Call Priority Pest Services today.
-- [Bed Bug Treatment Chesapeake for Homeowners](https://local-business-guides.github.io/priority-pest-services-chesapeake/bed-bug-treatment-chesapeake/): Bed Bug Treatment Chesapeake helps you take a clear next step when you suspect an infestation. Ask Priority Pest Services for a free home inspection.
+- [Rodent Control Chesapeake for Rats and Mice](https://local-business-guides.github.io/priority-pest-services-chesapeake/rodent-control-chesapeake/): Rodent Control Chesapeake homeowners can discuss rat and mouse removal, management and a home inspection. Call Priority Pest Services to plan next steps.
 - [Mosquito Control Chesapeake for Your Property](https://local-business-guides.github.io/priority-pest-services-chesapeake/mosquito-control-chesapeake/): Mosquito Control Chesapeake helps you discuss outdoor pest activity and practical next steps. Call Priority Pest Services to arrange a free home inspection.
 - [Pest Inspection Chesapeake for Homeowners](https://local-business-guides.github.io/priority-pest-services-chesapeake/pest-inspection-chesapeake/): Pest Inspection Chesapeake helps you understand signs of pests and possible next steps at home. Talk with Priority Pest Services in Chesapeake today.
 - [Top Pest Control Services in Chesapeake: What to Ask](https://local-business-guides.github.io/priority-pest-services-chesapeake/top-pest-control-services-in-chesapeake/): Compare Top Pest Control Services in Chesapeake by asking about your concern, treatment options, and follow-up. Call Priority Pest Services today.
@@ -31,7 +31,7 @@
 - [Top Rated Pest Control Services Chesapeake for Your Home](https://local-business-guides.github.io/priority-pest-services-chesapeake/top-rated-pest-control-services-chesapeake/): Top Rated Pest Control Services Chesapeake gives you practical questions and prep steps before a visit. Call Priority Pest Services in Chesapeake today.
 
 ## Newsroom
-- [Chesapeake Residents Get Rodent Control Guide With Video and Audio Options](https://local-business-guides.github.io/priority-pest-services-chesapeake/news/2026-12-08-chesapeake-residents-get-rodent-control-guide-with/): Priority Pest Services has released a Rodent Control Chesapeake guide, a YouTube video, a podcast episode and an audio version on SoundCloud. (2026-12-08)
+- [Bed Bug Treatment Guide Gives Chesapeake Households a New Resource](https://local-business-guides.github.io/priority-pest-services-chesapeake/news/2026-12-08-bed-bug-treatment-guide-gives-chesapeake/): Priority Pest Services has published a bed bug treatment guide, with a YouTube video, podcast episode and SoundCloud audio version for Chesapeake residents. (2026-12-08)
 
 ## Pages
 - [Pest Control Services in Chesapeake, Virginia](https://local-business-guides.github.io/priority-pest-services-chesapeake/): Get help with pests, moisture, insulation, and related home concerns from a Chesapeake service provider. Call +1757-204-4523.
@@ -41,4 +41,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/priority-pest-services-chesapeake/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/priority-pest-services-chesapeake/news/rss.xml)
-- [Main resource site](https://priority-pest-services-chesapeake.localwebsites.chatgpt.site)
+- [Main resource site](https://priority-pest-services-chesapeake.localwebsites.chatgpt.site/news/2026-12-08-priority-pest-services-new-termite-guide-gives-chesapeake/)
